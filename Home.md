@@ -7,4 +7,4 @@ Please feel free to contribute!
 
 ### Development tools
 
-- [[Emscripten Cheat Sheet|Emsripten]]
+- [[Emscripten Cheat Sheet|Emscripten]]
