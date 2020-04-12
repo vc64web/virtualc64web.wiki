@@ -8,3 +8,7 @@ Please feel free to contribute!
 ### Development tools
 
 - [[Emscripten Cheat Sheet|Emscripten]]
+
+
+### Development APIS
+- for gamecontroller we use plain html5 game controller API https://html5gamepad.com/ 
