@@ -12,3 +12,4 @@ Please feel free to contribute!
 
 ### Development APIs
 - for gamecontroller we use plain html5 game controller API https://html5gamepad.com/ 
+- for ui design we use https://www.w3schools.com/bootstrap4/default.asp
