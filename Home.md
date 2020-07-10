@@ -13,3 +13,6 @@ Please feel free to contribute!
 ### Development APIs
 - for gamecontroller we use plain html5 game controller API https://html5gamepad.com/ 
 - for ui design we use https://www.w3schools.com/bootstrap4/default.asp
+
+### is WASM it suitable for emulators 
+https://medium.com/@torch2424/webassembly-is-fast-a-real-world-benchmark-of-webassembly-vs-es6-d85a23f8e193
