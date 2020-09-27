@@ -2,11 +2,11 @@
 
 ## single actions
 
-### a single character 
+### a single keyboard action 
 simulates a keyboard press, 
 for example **B** for drop a bomb
 
-### a character sequence 
+### a keyboard action sequence 
 enclosed in single quotes like 'load"$",8,1' 
 
 ### joystick controller
