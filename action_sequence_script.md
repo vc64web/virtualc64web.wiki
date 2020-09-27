@@ -9,6 +9,11 @@ for example **B** for drop a bomb
 ### a character sequence 
 enclosed in single quotes like 'load"$",8,1' 
 
+### joystick controller
+ j<number><direction><press/release>
+for example j1fire1 or j2down1 followed somewhen by a j2down0 
+
+
 
 ## you can chain actions together with the => operator
 examples:
