@@ -3,7 +3,10 @@
 pure javascript can be used for more complex control ... 
 
 # API
-function sprite_xpos(0..7) gives the current position of the selected sprite... 
+function sprite_xpos(0..7) returns the current x-position of the selected sprite... 
+function sprite_ypos(0..7) returns the current x-position of the selected sprite... 
+function not_stopped(this_id) returns whether a the user asked the script to stop ... 
+
 
 # template for a game loop
 
@@ -68,6 +71,4 @@ async function my_aim_and_shoot(port)
 
 }
 
-
-
-alert('finish AI');
+alert('finished the script');
