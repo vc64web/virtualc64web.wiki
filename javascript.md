@@ -9,6 +9,8 @@ function sprite_ypos(0..7) returns the current x-position of the selected sprite
 
 function not_stopped(this_id) returns whether a the user asked the script to stop ... 
 
+function set_port_owner(1..2,PORT_ACCESSOR.MANUAL or PORT_ACCESSOR.BOT); returns previous port owner
+this gives exclusive control of the port so that signals do not mix   
 
 # template for a game loop
 
