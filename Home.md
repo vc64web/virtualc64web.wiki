@@ -2,6 +2,8 @@
 
 ### built in scripting API of vc64web 
 how extend or customize the emulator with game specific code fragments 
+
+- [[preconfig of scripts|preconfig]]
 - [[scripting support for simple tasks|action_sequence_script]]
 - [[scripting support for complex tasks like programming a game specific AI|javascript]]
 
