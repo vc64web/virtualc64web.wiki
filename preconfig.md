@@ -23,7 +23,7 @@ shows a progress bar right after start and hides it after 3 seconds.
 
 
 ### how to express json in URLs 
-JSON Strings go like this { "wide": "true" } for example expresses the property wide with the value true. 
+JSON Strings go like this { "wide": true } for example expresses the property wide with the value true. 
 For buttons and scripts there is the property { "buttons": [] }
 You see it is empty and buttons can be placed into the brackets. Lets do.
 
