@@ -29,4 +29,18 @@ You see it is empty and buttons can be placed into the brackets. Lets do.
 let's try
 https://dirkwhoffmann.github.io/virtualc64web/#{"buttons":[{"run":"true","script":"alert('hello%20world!')"}]}
 
-did you notice th %20 between hello and world ? This is the url encoding for a space. 
+did you notice the %20 between hello and world ? This is the url encoding for a space. 
+
+what if you have big scripts? Scripts with a lot of lines ... formatted lines ... 
+
+Well, in that case you go with the script_base64 property instead of script.
+
+if you don't know how to encode you may just put your script into here https://www.base64encode.org/
+which will convert it for you. Then copy the encoded script into the script_base64.
+
+the above example becomes this.
+
+https://dirkwhoffmann.github.io/virtualc64web/#{"buttons":[{"run":"true","script_base64":"YWxlcnQoJ2hlbGxvIHdvcmxkIScp"}]}
+
+
+ 
