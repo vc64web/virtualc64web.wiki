@@ -12,7 +12,7 @@ defines an action button in the bottom left corner, script is javascript languag
 
 `{"position":"top:0vh;right:0vw", "title":"[w]eapon", "key":"w", "lang":"actionscript", "script":"Space"}`
 
-defines an action button in the bottom left corner, script is vc64web propriety actionscript language.
+defines an action button in the top right corner, script is the vc64web propriety actionscript language.
 
 ### scripts without a button (background tasks)
 
