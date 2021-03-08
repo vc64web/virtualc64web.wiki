@@ -26,5 +26,7 @@ You see it is empty and buttons can be placed into the brackets. Lets do.
 
 { "buttons": [{"run":"true","script":"alert('hello world !')"}] }
 
+let's try
 https://dirkwhoffmann.github.io/virtualc64web/#{"buttons":[{"run":"true","script":"alert('hello%20world!')"}]}
-  
+
+did you notice th %20 between hello and world ? This is the url encoding for a space. 
