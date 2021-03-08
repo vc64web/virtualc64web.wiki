@@ -1,6 +1,6 @@
 # preconfiguration of scripts and action buttons
 
-this page explains how to preconfigure action buttons or even javascripts which may run in background.
+this page explains how to preconfigure action buttons or even javascripts which may run in background whithin the URL of vc64web.
 
 configuration is done with a JSON-String within the URL when vc64web is called
 
@@ -19,5 +19,12 @@ shows a progress bar right after start and hides it after 3 seconds.
 
 
 
-### how to express json in URLS 
-...
+### how to express json in URLs 
+JSON Strings go like this { "wide": "true" } for example expresses the property wide with the value true. 
+For buttons and scripts there is the property { "buttons": [] }
+You see it is empty and buttons can be placed into the brackets. Lets do.
+
+{ "buttons": [{"run":"true","script":"alert('hello world !')"}] }
+
+https://dirkwhoffmann.github.io/virtualc64web/#{"buttons":[{"run":"true","script":"alert('hello world !')"}]}
+  
