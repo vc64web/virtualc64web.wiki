@@ -27,11 +27,11 @@ JSON Strings go like this { "wide": "true" } for example expresses the property 
 For buttons and scripts there is the property { "buttons": [] }
 You see it is empty and buttons can be placed into the brackets. Lets do.
 
-`{ "buttons": [{"run":"true","script":"alert('hello world !')"}] }`
+`{ "buttons": [{"run":true,"script":"alert('hello world !')"}] }`
 
 let's try
 
-https://dirkwhoffmann.github.io/virtualc64web/#{"buttons":[{"run":"true","script":"alert('hello%20world!')"}]}
+https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"run":"true","script":"alert('hello%20world!')"}]}
 
 did you notice the %20 between hello and world ? This is the url encoding for a space. 
 
@@ -44,7 +44,7 @@ which will convert it for you. Then copy the encoded script into the script_base
 
 the above example becomes this.
 
-https://dirkwhoffmann.github.io/virtualc64web/#{"buttons":[{"run":"true","script_base64":"YWxlcnQoJ2hlbGxvIHdvcmxkIScp"}]}
+https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"run":true,"script_base64":"YWxlcnQoJ2hlbGxvIHdvcmxkIScp"}]}
 
 run a more complex background script 
 
