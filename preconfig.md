@@ -16,7 +16,7 @@ defines an action button in the bottom left corner, script is vc64web propriety 
 
 ### scripts without a button (background tasks)
 
-`{"run":"true", "script":"$('#alert_wait').show();await action('3000ms');$('#alert_wait').hide();"}`
+`{"run":true, "script":"$('#alert_wait').show();await action('3000ms');$('#alert_wait').hide();"}`
 
 shows a progress bar right after start and hides it after 3 seconds.
 
@@ -31,7 +31,7 @@ You see it is empty and buttons can be placed into the brackets. Lets do.
 
 let's try
 
-https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"run":"true","script":"alert('hello%20world!')"}]}
+https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"run":true,"script":"alert('hello%20world!')"}]}
 
 did you notice the %20 between hello and world ? This is the url encoding for a space. 
 
