@@ -39,12 +39,14 @@ what if you have big scripts? Scripts with a lot of lines ... formatted lines ..
 
 Well, in that case you go with the script_base64 property instead of script.
 
-if you don't know how to encode you may just put your script into here https://www.base64encode.org/
-which will convert it for you. Then copy the encoded script into the script_base64.
-
 the above example becomes this.
 
 https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"run":true,"script_base64":"YWxlcnQoJ2hlbGxvIHdvcmxkIScp"}]}
+
+
+if you don't know how to encode you may just put your script into here https://www.base64encode.org/
+which will convert it for you. Then copy the encoded script into the script_base64.
+
 
 run a more complex background script which interacts with the C64 Hardware via peek and pokes
 
