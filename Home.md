@@ -13,5 +13,5 @@ devtools used to built vc64web
 - [[Emscripten Cheat Sheet|Emscripten]]
 
 APIs used by vc64web
-- for gamecontroller we use plain html5 game controller API https://html5gamepad.com/ 
+- for gamecontroller we use the plain html5 game controller API
 - for ui design we use https://www.w3schools.com/bootstrap4/default.asp
