@@ -52,8 +52,8 @@ _note_: start.sh starts an webserver with URL base path pointing to the folder w
 * XBoxController standard digipad and analog stick mapping supported
 * migration to dirks new (still unreleased) v4 Core ... paves the way for a later vAmigaWeb project
 * 2nd SID support, settings for different ReSID quality settings, color palette 
-* include a real micro codeeditor for editing action script / javascript. Maybe one of
- [these](https://ourcodeworld.com/articles/read/309/top-5-best-code-editor-plugins-written-in-javascript) ? We use Codemirror now. 
+* include a real micro codeeditor for editing action script / javascript. ~Maybe one of
+ [these](https://ourcodeworld.com/articles/read/309/top-5-best-code-editor-plugins-written-in-javascript) ?~ We use Codemirror now. 
 
 
 ## next goals might be
