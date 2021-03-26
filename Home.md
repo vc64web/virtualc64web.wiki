@@ -8,11 +8,13 @@ e.g. built in scripting API of vc64web or how extend or customize the emulator w
 - [[scripting support for complex tasks like programming a game specific AI|javascript]]
 
 
-### development
-devtools used to built vc64web
-- [[Emscripten Cheat Sheet|Emscripten]]
 
-APIs used by vc64web
+### APIs used and consumed by vc64web
+
+c64web uses Emscripten as development toolchain 
+- [[short Emscripten Toolchain how to|Emscripten]]
+
+external APIs that vc64web relies on
 - for compiling C/C++ and the use of SDL2 we use Emscripten 
 - for the C64 emulation we use this core https://github.com/dirkwhoffmann/virtualc64
 - for ui design we use https://www.w3schools.com/bootstrap4/default.asp
