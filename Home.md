@@ -1,9 +1,9 @@
-[[technical feature list |summary]]
+[[technical feature list write up |summary]]
 
-### built in scripting API of vc64web 
-how extend or customize the emulator with game specific code fragments 
-
-- [[preconfig of scripts|preconfig]]
+### APIs provided by vc64web for extending its use
+e.g. built in scripting API of vc64web or how extend or customize the emulator with game specific code fragments 
+- [[simple preconfiguration|simple_preconfig]]
+- [[preconfig of scripts and buttons|preconfig]]
 - [[scripting support for simple tasks|action_sequence_script]]
 - [[scripting support for complex tasks like programming a game specific AI|javascript]]
 
