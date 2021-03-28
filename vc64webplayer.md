@@ -13,7 +13,7 @@ locate the end of the `<head>` element of your webpage and insert the following 
 <script src="https://dirkwhoffmann.github.io/virtualc64web/js/vc64web_player.js"></script>
 ```
 
-### (2) add styles right after the script element
+### (2) add styles right after the script element and modify colors to your needs
 
 ```html
 <style>
