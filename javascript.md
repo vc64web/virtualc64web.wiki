@@ -3,34 +3,35 @@
 pure javascript can be used for more complex control ... 
 
 # API
-`function sprite_xpos(0..7) returns the current x-position of the selected sprite... `
-
-`function sprite_ypos(0..7) returns the current x-position of the selected sprite... `
-
-`function not_stopped(this_id) returns whether a the user asked the script to stop ... `
-
-`function set_port_owner(1..2,PORT_ACCESSOR.MANUAL or PORT_ACCESSOR.BOT); returns previous port owner`
+```javascript
+function sprite_xpos(0..7) //returns the current x-position of the selected sprite... 
+```
+```javascript
+function sprite_ypos(0..7) //returns the current x-position of the selected sprite... 
+```
+```javascript
+function not_stopped(this_id) returns whether a the user asked the script to stop ... 
+```
+```javascript
+function set_port_owner(1..2,PORT_ACCESSOR.MANUAL or PORT_ACCESSOR.BOT); returns previous port owner
+```
 
 this gives exclusive control of the port so that signals do not mix   
 
 # template for a game loop
-
-`//repeats action until action button is pressed again`
-
-`while(not_stopped(this_id))`
-
-`{`
-
-      //do some action
-      await action("A=>500ms"); // presses Keyboard 'A' and waits 500ms
-
-`}`
-
+```javascript
+//repeats action until action button is pressed again
+while(not_stopped(this_id))
+{
+  //do some action
+  await action("A=>500ms"); // presses Keyboard 'A' and waits 500ms
+}
+```
 
 # example
 
-js:
 
+```javascript
 var x=sprite_xpos(1);
 
 var y=sprite_ypos(1);
@@ -76,3 +77,4 @@ async function my_aim_and_shoot(port)
 }
 
 alert('finished the script');
+```
