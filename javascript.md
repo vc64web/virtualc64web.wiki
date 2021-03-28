@@ -15,17 +15,16 @@ this gives exclusive control of the port so that signals do not mix
 
 # template for a game loop
 
-//repeats action until action button is pressed again 
+`//repeats action until action button is pressed again`
 
-while(not_stopped(this_id))
+`while(not_stopped(this_id))`
 
-{
+`{`
 
-  //do some action
+      //do some action
+      await action("A=>500ms"); // presses Keyboard 'A' and waits 500ms
 
-  await action("A=>500ms"); // presses Keyboard 'A' and waits 500ms
-
-}
+`}`
 
 
 # example
