@@ -53,6 +53,7 @@ we do this by adding a `onclick=" ... do some stuff ..."` attribute to the image
 <img 
   id="my_preview_pic_123" 
   src="..." 
-  onclick="vc64web_player.load(this, '#openROMS=true#navbar=hidden#wide=true#border=1.0', 'http://csdb.dk/getinternalfile.php/206403/to_norah.prg');return false;" />
+  onclick="vc64web_player.load(this, '#openROMS=true#navbar=hidden#wide=true#border=1.0', 'http://csdb.dk/getinternalfile.php/206403/to_norah.prg');return false;" 
+/>
 ```
 
