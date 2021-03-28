@@ -10,13 +10,13 @@ function sprite_xpos(0..7) //returns the current x-position of the selected spri
 function sprite_ypos(0..7) //returns the current x-position of the selected sprite... 
 ```
 ```javascript
-function not_stopped(this_id) returns whether a the user asked the script to stop ... 
+function not_stopped(this_id) //returns whether a the user asked the script to stop ... 
 ```
 ```javascript
+//set_port_owner gives exclusive control of the port so that signals do not mix   
 function set_port_owner(1..2,PORT_ACCESSOR.MANUAL or PORT_ACCESSOR.BOT); returns previous port owner
 ```
 
-this gives exclusive control of the port so that signals do not mix   
 
 # template for a game loop
 ```javascript
