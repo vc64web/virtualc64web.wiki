@@ -61,3 +61,23 @@ lets look this example in a browser
 https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example.html
 
 
+that was the most straight forward integration. The joystick port 2 has been linked to the cursor direction keys and the space key for joystick fire. 
+
+What about `touchscreen devices` ? Here we want to be able to control with a virtual joystick on the touch surface. 
+
+Let's do ...
+
+strategy: we need to know whether we have been asked to start the player by a touch or a mouse click
+
+we do this by adding a `ontouchstart="... do some stuff..."` attribute to the image element
+
+
+```html
+<img 
+  id="my_preview_pic_123" 
+  src="..." 
+  ontouchstart="touched=true"
+  onclick="let touch=(typeof touched!='undefined')?touched:false;touched=false;let config={touch:touch,openROMS:true,navbar:false,wide:true,border:0.3,port2:true,url:'http://dirkwhoffmann.github.io/virtualc64web/doc/media/wolfling14.prg'}; vc64web_player.load(this,encodeURIComponent(JSON.stringify(config)));return false;">			
+/>
+```
+
