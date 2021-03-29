@@ -37,7 +37,6 @@ locate the end of the `<head>` element of your webpage and insert the following 
 ```
 
 ### (3) locate the element in which the player has to be rendered into ... 
-this element has to have an id.
 
 
 ```html
@@ -57,6 +56,8 @@ we do this by adding a `onclick=" ... do some stuff ..."` attribute to the image
 />
 ```
 
-lets look this example in a browser https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example.html
+lets look this example in a browser 
+
+https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example.html
 
 
