@@ -56,7 +56,7 @@ we do this by adding a `onclick=" ... do some stuff ..."` attribute to the image
 />
 ```
 
-lets look this example in a browser 
+lets try this example in a browser 
 
 https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example.html
 
@@ -80,6 +80,13 @@ we do this by adding a `ontouchstart="... do some stuff..."` attribute to the im
   onclick="let touch=(typeof touched!='undefined')?touched:false;touched=false;let config={touch:touch,openROMS:true,navbar:false,wide:true,border:0.3,port2:true,url:'http://dirkwhoffmann.github.io/virtualc64web/doc/media/wolfling14.prg'}; vc64web_player.load(this,encodeURIComponent(JSON.stringify(config)));return false;"		
 />
 ```
+
+lets try this now on a touchscreen browser 
+
+https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example2.html
+ 
+
+
 
 Out of the box the player can start any title in the csdb.dk although the are resident on a different origin. This because the guys at csdb granted us CORS (Cross Origin Resource Sharing). 
 
