@@ -88,13 +88,13 @@ https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example2.html
 
 
 
-Out of the box the player can start any title in the csdb.dk although the are resident on a different origin. This because the guys at csdb granted us CORS (Cross Origin Resource Sharing). 
+Out of the box the player can start any title in the csdb.dk although they are resident on a different origin. This because the guys at csdb explicitely granted us CORS (Cross Origin Resource Sharing). 
 
 But when you want to load the c64 app from your own server its likely that it is not granted yet. 
 
 First it is easy to grant CORS if you can alter the http-response header when serving the c64 program. 
 
-"Access-Control-Allow-Origin: *" or "Access-Control-Allow-Origin: https://dirkwhoffmann.github.io/"
+`Access-Control-Allow-Origin: *` or `Access-Control-Allow-Origin: https://dirkwhoffmann.github.io/`
 
 Alternate way of loading a c64 program without need of CORS. 
 If you can not grant CORS then there is another way to load an arbritary program from your web page. 
