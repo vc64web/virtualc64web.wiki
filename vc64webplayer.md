@@ -61,7 +61,7 @@ lets try this example in a browser
 https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example.html
 
 
-that was the most straight forward integration. The joystick port 2 has been linked to the cursor direction keys and the space key for joystick fire. 
+that was the most straight forward integration. The joystick port 2 has been linked to the cursor direction keys and the space key for joystick fire. (_hint: You can try yourself when saving that html page on your filesystem editing it as you like and open it with your browser._) 
 
 What about `touchscreen devices` ? Here we want to be able to control with a virtual joystick on the touch surface. 
 
