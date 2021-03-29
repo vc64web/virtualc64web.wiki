@@ -81,11 +81,12 @@ we do this by adding a `ontouchstart="... do some stuff..."` attribute to the im
 />
 ```
 
+Out of the box the player can start any title in the csdb.dk although the are resident on a different origin. This because the guys at csdb granted us CORS (Cross Origin Resource Sharing). 
 
-and then there is CORS your browser police men...
+But when you want to load the c64 app from your own server its likely that it is not granted yet. 
 
+First it is easy to grant CORS if you can alter the http-response header when serving the c64 program. 
 
-
-ways get loading a c64 app without CORS
-+load same site stored c64 app into the emulator after it has been started via javascript
-+ 
+Alternate way of loading a c64 program without need of CORS. 
+If you can not grant CORS then there is another way to load an arbritary program from your web page. 
++simply load a same site stored c64 app into the emulator after it has been started via javascript
