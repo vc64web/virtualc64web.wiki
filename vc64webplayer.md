@@ -87,6 +87,8 @@ But when you want to load the c64 app from your own server its likely that it is
 
 First it is easy to grant CORS if you can alter the http-response header when serving the c64 program. 
 
+"Access-Control-Allow-Origin: *" or "Access-Control-Allow-Origin: https://dirkwhoffmann.github.io/"
+
 Alternate way of loading a c64 program without need of CORS. 
 If you can not grant CORS then there is another way to load an arbritary program from your web page. 
 +simply load a same site stored c64 app into the emulator after it has been started via javascript
