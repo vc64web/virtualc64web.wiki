@@ -81,3 +81,11 @@ we do this by adding a `ontouchstart="... do some stuff..."` attribute to the im
 />
 ```
 
+
+and then there is CORS your browser police men...
+
+
+
+ways get loading a c64 app without CORS
++load same site stored c64 app into the emulator after it has been started via javascript
++ 
