@@ -1,4 +1,4 @@
-We created a web component which renders an iframe over an existing HTML element for example an image element. Or in other words the vc64webplayer can exchange an existing HTML element a `<div>` or `<img>` element with an `<iframe>` element in which it loads the emulator. 
+We created a separate web component which renders an iframe over an existing HTML element for example an image element and loads the emulator into it. Or in other words the vc64webplayer can exchange an existing HTML element a `<div>` or `<img>` element with an `<iframe>` element in which it loads the emulator. 
 
 **This technique allows you to embed vc64web into an existing HTML page without even serving any emulator file at all.**
 
@@ -53,7 +53,10 @@ we do this by adding a `onclick=" ... do some stuff ..."` attribute to the image
 <img 
   id="my_preview_pic_123" 
   src="..." 
-  onclick="vc64web_player.load(this, '#openROMS=true#navbar=hidden#wide=true#border=1.0', 'http://csdb.dk/getinternalfile.php/206403/to_norah.prg');return false;" 
+  onclick="vc64web_player.load(this, '#openROMS=true#navbar=hidden#wide=true#border=0.3#port2=true', 'http://dirkwhoffmann.github.io/virtualc64web/doc/media/wolfling14.prg');return false;" 
 />
 ```
+
+lets look this example in a browser https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example.html
+
 
