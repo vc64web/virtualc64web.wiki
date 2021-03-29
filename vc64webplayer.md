@@ -77,7 +77,7 @@ we do this by adding a `ontouchstart="... do some stuff..."` attribute to the im
   id="my_preview_pic_123" 
   src="..." 
   ontouchstart="touched=true"
-  onclick="let touch=(typeof touched!='undefined')?touched:false;touched=false;let config={touch:touch,openROMS:true,navbar:false,wide:true,border:0.3,port2:true,url:'http://dirkwhoffmann.github.io/virtualc64web/doc/media/wolfling14.prg'}; vc64web_player.load(this,encodeURIComponent(JSON.stringify(config)));return false;">			
+  onclick="let touch=(typeof touched!='undefined')?touched:false;touched=false;let config={touch:touch,openROMS:true,navbar:false,wide:true,border:0.3,port2:true,url:'http://dirkwhoffmann.github.io/virtualc64web/doc/media/wolfling14.prg'}; vc64web_player.load(this,encodeURIComponent(JSON.stringify(config)));return false;"		
 />
 ```
 
