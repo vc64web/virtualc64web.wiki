@@ -4,9 +4,9 @@ to make this as easy and non-invasive as possible, we created a separate compone
 
 **This technique allows you to embed vc64web into an existing HTML page without even serving any emulator file at all.**
 
-How it works ...
+How does it works? Give me a recipe!
 
-to integrate the player into your webpage follow this three steps 
+Well, to integrate the player into your webpage follow three steps 
  
 ### (1) add a reference to the vc64web_player.js file  
 locate the end of the `<head>` element of your webpage and insert the following script element
@@ -77,7 +77,7 @@ Here we want to be able to control with a virtual joystick on the touch surface.
 
 Let's do ...
 
-strategy: we need to know whether we have been asked to start the player by a touch or a mouse click
+_strategy_: we need to know whether we have been asked to start the player by a touch or a mouse click
 
 we do this by adding a `ontouchstart="... do some stuff..."` attribute to the image element
 
@@ -96,12 +96,12 @@ lets try this now on a touchscreen browser
 https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example2.html
  
 
-### Then there is the browser police
-Modern browsers implement security policies, which prevents javascript out of the box to load resources from different adresses (here called origins). 
+### It does not load my c64-program 😱! ... then you probably have been stopped by the browser police 👮
+Modern browsers implement security policies, which prevent javascript out of the box to load resources from different adresses (they call it origins). 
  
-Fortunately the player can start any title in the csdb.dk although they are resident on a different origin. This because the guys at csdb explicitely granted us CORS (Cross Origin Resource Sharing). 
+Fortunately the player can start any title in the csdb.dk, although they are resident on a different origin. This works because the guys at csdb explicitely granted us CORS (Cross Origin Resource Sharing). 
 
-But when you want to load the c64 app from your own site its likely that it is not granted yet. That is because the player is likely loaded from a different origin than your webpage. 
+But when you want to load the c64 app from your own site its likely that it is not granted yet. That is because vc64web is likely loaded from a different origin than your webpage. 
 
 First it is easy to grant CORS if you can alter the http-response header when serving the c64 program. 
 
@@ -119,7 +119,7 @@ If you can not grant CORS then there is another way to load an arbritary program
 
 It is possible to simply load a same site stored c64 app, e.g. your webpage loads the program from your site and passes it into the emulator after it has been started.
 
-This technique I call it "iFrame ressource injection" IFRI is supported by the webplayer ...
+This technique (_I call it "iFrame ressource injection technology" IFRIT_) is supported by vc64web ...
 
 you just have to create a file descriptor
 ```javascript
@@ -144,12 +144,13 @@ onclick="let touch=(typeof touched!='undefined')?touched:false;touched=false;let
 />
 ```
 
-the difference is that the c64 program is now loaded from from javascript of your own website (the referenced player) rather than from the javascript of the website where the vc64web emulator is hosted.
+the difference is that the c64 program is now loaded from the javascript of your own website (the referenced player) rather than from the javascript of the website where the vc64web emulator is hosted (the different origin).
 
 lets try this now in a browser 
 
 https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example3.html
 
+### I can not upload files ... I can only edit my HTML page ...
 
 What if you are in the poor situation that you can write html but you can not upload any c64 file to your webserver ? Well we thought on that case too.
 
@@ -173,3 +174,6 @@ https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example4.html
 
 and here the example for passing a c64 programm encoded in a base64 string
 https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example5.html
+
+
+something still unclear or not working ? get in touch with us...
