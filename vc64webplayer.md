@@ -92,7 +92,7 @@ we do this by adding a `ontouchstart="... do some stuff..."` attribute to the im
 ```
 
 _BTW: we just used the JSON notation for preconfig instead of the simple hashtag notation_
-_the JSON notation is described in [[preconfig of scripts and buttons|preconfig]]_
+_the JSON notation is described in [[preconfig with JSON notation|json_preconfig]]_
 
 
 lets try the touchscreen sensitiv version now on a touchscreen browser 
