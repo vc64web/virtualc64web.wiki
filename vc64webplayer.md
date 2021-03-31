@@ -87,8 +87,9 @@ https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example2.html
  
 
 ### Then there is the browser police 
-
-Out of the box the player can start any title in the csdb.dk although they are resident on a different origin. This because the guys at csdb explicitely granted us CORS (Cross Origin Resource Sharing). 
+Modern browsers implement security policies, which prevents javascript out of the box to load resources from different adresses (here called origins). 
+ 
+Fortunately the player can start any title in the csdb.dk although they are resident on a different origin. This because the guys at csdb explicitely granted us CORS (Cross Origin Resource Sharing). 
 
 But when you want to load the c64 app from your own site its likely that it is not granted yet. That is because the player is likely loaded from a different origin than your webpage. 
 
