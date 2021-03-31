@@ -141,3 +141,25 @@ lets try this now in a browser
 https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example3.html
 
 
+What if you are in the poor situation that you can write html but you can not upload any c64 file to your webserver ? Well we thought on that case too.
+
+you can have a binary file descriptor
+```javascript
+vc64web_player.samesite_file={
+  bin: (),
+  name:'samesite_wolfling.prg'
+}; 
+```
+or you can pass a base64 file descriptor
+```javascript
+vc64web_player.samesite_file={
+  base64: 'AQgLCB4AnjIwNjEAAACgAHipAI2RA...3z2Z3t2srQ71hMQg3M8g==',
+  name:'samesite_wolfling.prg'
+}; 
+```
+
+see the example for passing a binary program
+https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example4.html
+
+and here the example for passing a c64 programm encoded in a base64 string
+https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example5.html
