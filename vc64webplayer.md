@@ -86,11 +86,11 @@ lets try this now on a touchscreen browser
 https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example2.html
  
 
-
+### Then there is the browser police 
 
 Out of the box the player can start any title in the csdb.dk although they are resident on a different origin. This because the guys at csdb explicitely granted us CORS (Cross Origin Resource Sharing). 
 
-But when you want to load the c64 app from your own server its likely that it is not granted yet. 
+But when you want to load the c64 app from your own site its likely that it is not granted yet. That is because the player is likely loaded from a different origin than your webpage. 
 
 First it is easy to grant CORS if you can alter the http-response header when serving the c64 program. 
 
@@ -100,6 +100,38 @@ or
 
 `Access-Control-Allow-Origin: https://dirkwhoffmann.github.io/`
 
-Alternate way of loading a c64 program without need of CORS. 
-If you can not grant CORS then there is another way to load an arbritary program from your web page. 
-+simply load a same site stored c64 app into the emulator after it has been started via javascript
+Also if your webpage is hosted at github.io then these headers are set by default. Hosting a website at github.io with gh-pages is free for github users.)
+
+
+### Alternate ways of loading a c64 program from your site without need of CORS. 
+If you can not grant CORS then there is another way to load an arbritary program into the emulator from your own web page.
+
+It is possible to simply load a same site stored c64 app, e.g. your webpage loads the program from your site and passes it into the emulator after it has been started.
+
+This technique I call it "iFrame ressource injection" IFRI is supported by the webplayer ...
+
+you just have to create a file descriptor
+```javascript
+let my_file={url:'https://my-c64-website.de/wolfling14.prg',name:'samesite_wolfling.prg'}; 
+```
+
+and then pass it to the player before you call load, like this ...
+```javascript
+vc64web_player.samesite_file=my_file;
+```
+
+lets try this with our example
+
+```html
+<img 
+style="width:60vw" src="../images/wolfling.gif" 
+ontouchstart="touched=true"
+onclick="let touch=(typeof touched!='undefined')?touched:false;touched=false;let config={touch:touch,openROMS:true,navbar:false,wide:true,border:0.3,port2:true}; vc64web_player.samesite_file={url:'https://dirkwhoffmann.github.io/virtualc64web/doc/media/wolfling14.prg',name:'samesite_wolfling.prg'};vc64web_player.load(this,encodeURIComponent(JSON.stringify(config)));return false;"		
+/>
+```
+
+
+
+lets try this now in a browser 
+
+https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example3.html
