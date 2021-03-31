@@ -14,6 +14,14 @@ defines an action button in the bottom left corner, script is javascript languag
 
 defines an action button in the top right corner, script is the vc64web propriety actionscript language.
 
+lets have a look at this example (key w is remapped to space)
+
+https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"position":"bottom:0vh;left:0vw", "title":"[w]eapon", "key":"w", "script":"action('Space')"}]}
+
+lets have a look at this example (key a is remapped to b)
+
+https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{ "key":"a","lang":"actionscript","script":"'HELLO'"}]}
+
 ### scripts without a button (background tasks)
 
 `{"run":true, "script":"$('#alert_wait').show();await action('3000ms');$('#alert_wait').hide();"}`
