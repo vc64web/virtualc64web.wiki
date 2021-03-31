@@ -18,7 +18,7 @@ lets have a look at this example (key w is remapped to space)
 
 https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"position":"bottom:0vh;left:0vw","title":"[w]eapon","key":"w","script":"action('Space')"}]}
 
-lets have a look at this example (key a is remapped to b)
+lets have a look at this example (key a is remapped to b, button is not visible)
 
 https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"key":"a","lang":"actionscript","script":"'HELLO'"}]}
 
