@@ -91,7 +91,11 @@ we do this by adding a `ontouchstart="... do some stuff..."` attribute to the im
 />
 ```
 
-lets try this now on a touchscreen browser 
+_BTW: we just used the JSON notation for preconfig instead of the simple hashtag notation_
+_the JSON notation is described in [[preconfig of scripts and buttons|preconfig]]_
+
+
+lets try the touchscreen sensitiv version now on a touchscreen browser 
 
 https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example2.html
  
