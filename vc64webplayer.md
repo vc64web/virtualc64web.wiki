@@ -112,7 +112,10 @@ This technique I call it "iFrame ressource injection" IFRI is supported by the w
 
 you just have to create a file descriptor
 ```javascript
-let my_file={url:'https://my-c64-website.de/wolfling14.prg',name:'samesite_wolfling.prg'}; 
+let my_file={
+  url:'https://my-c64-website.de/wolfling14.prg',
+  name:'samesite_wolfling.prg'
+}; 
 ```
 
 and then pass it to the player before you call load, like this ...
@@ -120,7 +123,7 @@ and then pass it to the player before you call load, like this ...
 vc64web_player.samesite_file=my_file;
 ```
 
-lets try this with our example
+lets use the samesite loading for our example 
 
 ```html
 <img 
@@ -130,7 +133,7 @@ onclick="let touch=(typeof touched!='undefined')?touched:false;touched=false;let
 />
 ```
 
-
+the difference is that the c64 program is now loaded from your own website rather than from the website where th vc64web emulator is hosted.
 
 lets try this now in a browser 
 
