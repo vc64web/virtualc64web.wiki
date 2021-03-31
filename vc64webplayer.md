@@ -4,7 +4,7 @@ to make this as easy and non-invasive as possible, we created a separate compone
 
 **This technique allows you to embed vc64web into an existing HTML page without even serving any emulator file at all.**
 
-How does it works? Give me a recipe!
+How does it work? Give me a recipe!
 
 Well, to integrate the player into your webpage follow three steps 
  
@@ -163,7 +163,7 @@ What if you are in the poor situation that you can write html but you can not up
 you can have a binary file descriptor
 ```javascript
 vc64web_player.samesite_file={
-  bin: (),
+  bin: Uint8Array.from(something),
   name:'samesite_wolfling.prg'
 }; 
 ```
