@@ -100,7 +100,9 @@ lets try the touchscreen sensitiv version now on a touchscreen browser
 https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example2.html
  
 
-### It does not load my c64-program 😱! ... then you probably have been stopped by the browser police 👮
+### It does not load my c64-program 😱! 
+... then you probably have been stopped by the browser police 👮
+
 Modern browsers implement security policies, which prevent javascript out of the box to load resources from different adresses (they call it origins). 
  
 Fortunately the player can start any title in the csdb.dk, although they are resident on a different origin. This works because the guys at csdb explicitely granted us CORS (Cross Origin Resource Sharing). 
