@@ -16,11 +16,11 @@ defines an action button in the top right corner, script is the vc64web propriet
 
 lets have a look at this example (key w is remapped to space)
 
-https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"position":"bottom:0vh;left:0vw", "title":"[w]eapon", "key":"w", "script":"action('Space')"}]}
+https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"position":"bottom:0vh;left:0vw","title":"[w]eapon","key":"w","script":"action('Space')"}]}
 
 lets have a look at this example (key a is remapped to b)
 
-https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{ "key":"a","lang":"actionscript","script":"'HELLO'"}]}
+https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"key":"a","lang":"actionscript","script":"'HELLO'"}]}
 
 ### scripts without a button (background tasks)
 
