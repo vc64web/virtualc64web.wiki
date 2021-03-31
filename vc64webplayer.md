@@ -1,10 +1,12 @@
-We created a separate web component which renders an iframe over an existing HTML element for example an image element and loads the emulator into it. Or in other words the vc64webplayer can exchange an existing HTML element a `<div>` or `<img>` element with an `<iframe>` element in which it loads the emulator. 
+this tutorial explains how to embed the emulator on your own website.
+
+to make this as easy and non-invasive as possible, we created a separate component next to the vc64web itself, which renders an iframe over an existing HTML element of your own webpage for example an image element and loads the emulator into it. Or in other words the vc64webplayer can exchange an existing HTML element of your webpage for example a `<div>` or `<img>` element with an `<iframe>` element in which it then loads the emulator.
 
 **This technique allows you to embed vc64web into an existing HTML page without even serving any emulator file at all.**
 
 How it works ...
 
-to integrate the player three steps have to be done
+to integrate the player into your webpage follow this three steps 
  
 ### (1) add a reference to the vc64web_player.js file  
 locate the end of the `<head>` element of your webpage and insert the following script element
@@ -12,6 +14,9 @@ locate the end of the `<head>` element of your webpage and insert the following 
 ```html
 <script src="https://dirkwhoffmann.github.io/virtualc64web/js/vc64web_player.js"></script>
 ```
+
+this will include the functionality to spawn the emulator into an element of your web page
+
 
 ### (2) add styles right after the script element and modify colors to your needs
 
@@ -63,7 +68,12 @@ https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example.html
 
 that was the most straight forward integration. The joystick port 2 has been linked to the cursor direction keys and the space key for joystick fire. (_hint: You can try yourself when saving that html page on your filesystem editing it as you like and open it with your browser._) 
 
-What about `touchscreen devices` ? Here we want to be able to control with a virtual joystick on the touch surface. 
+also take a look at all possible preconfig items at [[simple preconfiguration|simple_preconfig]]
+
+
+### But but but what about my iPhone? And what about `touchscreen devices` ? 
+
+Here we want to be able to control with a virtual joystick on the touch surface. 
 
 Let's do ...
 
@@ -86,7 +96,7 @@ lets try this now on a touchscreen browser
 https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example2.html
  
 
-### Then there is the browser police 
+### Then there is the browser police
 Modern browsers implement security policies, which prevents javascript out of the box to load resources from different adresses (here called origins). 
  
 Fortunately the player can start any title in the csdb.dk although they are resident on a different origin. This because the guys at csdb explicitely granted us CORS (Cross Origin Resource Sharing). 
