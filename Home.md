@@ -7,6 +7,7 @@ e.g. built in scripting API of vc64web or how extend or customize the emulator w
 - [[preconfig of scripts and buttons|preconfig]]
 - [[scripting support for simple tasks|action_sequence_script]]
 - [[scripting support for complex tasks like programming a game specific AI|javascript]]
+- [[using direct start links|direct_start]]
 - [[using the web player for embedding and controlling vc64web inside another webpage|vc64webplayer]]
 
 
