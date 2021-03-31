@@ -9,9 +9,11 @@ one exception is the hashtag preconfig for the second SID ... as 2ndSID is no va
   `#2ndSID=d420` is in JSON now {"_2ndSID":"d420"}
 
 example of auto starting 
-https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"wide":true,"border":false,"url":'http://csdb.dk/getinternalfile.php/209012/transmission64-2021.prg'}
+
+https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"wide":true,"border":false,"url":"http://csdb.dk/getinternalfile.php/209012/transmission64-2021.prg"}
 
 example of an autorun script
+
 https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"run":true,"script":"await%20wasm_ready_after_reset();action(`'helloworld'`)"}]}
 
 
