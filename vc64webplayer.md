@@ -134,8 +134,10 @@ onclick="let touch=(typeof touched!='undefined')?touched:false;touched=false;let
 />
 ```
 
-the difference is that the c64 program is now loaded from your own website rather than from the website where th vc64web emulator is hosted.
+the difference is that the c64 program is now loaded from from javascript of your own website (the referenced player) rather than from the javascript of the website where the vc64web emulator is hosted.
 
 lets try this now in a browser 
 
 https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example3.html
+
+
