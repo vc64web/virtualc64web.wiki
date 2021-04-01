@@ -47,3 +47,5 @@ the number directly after the keyword loop expresses how often the loop has to b
 lets look this in real on vc64web 
 
 https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"title":"example","run":true,"lang":"actionscript","script":"3000ms=>loop5{'F'=>j1fire1=>100ms=>j1fire0=>150ms}"}]}
+
+the script will wait 3 seconds and emit F keyboard press and a joystick1 fire press for 5 times
