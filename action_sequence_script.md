@@ -42,3 +42,8 @@ simple loops are expressed in this way:
 `loop5{j1fire1=>100ms=>j1fire0=>150ms}` 
 
 the number directly after the keyword loop expresses how often the loop has to be repeated
+
+
+lets look this in real on vc64web 
+
+https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"title":"example","lang":"actionscript","script":"loop5{j1fire1=>100ms=>j1fire0=>150ms}"}]}
