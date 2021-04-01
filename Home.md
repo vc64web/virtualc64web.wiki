@@ -1,7 +1,8 @@
 ### introduction and overview
 - [[technical feature list write up |summary]]
+- [the source code](https://github.com/dirkwhoffmann/virtualc64web)
 
-### preconfiguration and scripting APIs of vc64web for extending its use
+### preconfiguration and scripting API of vc64web for extending its use
 - [[simple hashtag preconfiguration|simple_preconfig]]
 - [[preconfig with JSON notation|json_preconfig]]
 - [[using direct start links for sharing on social media|direct_start]]
