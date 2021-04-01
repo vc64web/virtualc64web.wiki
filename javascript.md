@@ -23,7 +23,7 @@ await wasm_ready_after_reset();
 ```
 
 ```javascript
-//simulates an runstop restore key press
+//simulates in the correct order a runstop restore key press
 wasm_runstop_restore();
 ```
 
