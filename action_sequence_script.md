@@ -1,4 +1,15 @@
-# action sequence script
+scripting in vc64web can be expressed in two different languages ...
+
+in javascript for more complex scenarios and in _action-sequence-script_ a script language specifically designed for the basic needs of the c64 emulation. 
+
+If you don't like to bother with this simple script language and want directly get to the real complex javascript language then you should know that you can always write action-sequence-script in javascript too. You do can this action("...put some action script in here...") 
+e.g. javascript fire on joystick1 for 100ms expressed with a action-sequence-script call 
+```javascript
+  action('j1fire1=>100ms=>j1fire0'); 
+```
+
+This chapter is about action-sequence-script.
+
 
 ## single actions
 
