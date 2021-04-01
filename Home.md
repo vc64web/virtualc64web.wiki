@@ -4,7 +4,7 @@
 ### preconfiguration and scripting APIs of vc64web for extending its use
 - [[simple hashtag preconfiguration|simple_preconfig]]
 - [[preconfig with JSON notation|json_preconfig]]
-- [[using direct start links|direct_start]]
+- [[using direct start links for sharing on social media|direct_start]]
 - [[using the web player for embedding and controlling vc64web inside another webpage|vc64webplayer]]
 - [[preconfig of scripts and buttons|preconfig]]
 - [[scripting support for simple tasks|action_sequence_script]]
