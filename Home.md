@@ -1,5 +1,5 @@
 ### introduction and overview
--[[technical feature list write up |summary]]
+- [[technical feature list write up |summary]]
 
 ### preconfiguration and scripting APIs of vc64web for extending its use
 - [[simple hashtag preconfiguration|simple_preconfig]]
@@ -11,4 +11,4 @@
 - [[scripting support for complex tasks like programming a game specific AI|javascript]]
 
 ### the technical stack on which vc64web is built on 
-[[APIs used and consumed by vc64web|technical_stack]]
+- [[APIs used and consumed by vc64web|technical_stack]]
