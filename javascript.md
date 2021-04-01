@@ -17,6 +17,16 @@ function not_stopped(this_id) //returns whether a the user asked the script to s
 function set_port_owner(1..2,PORT_ACCESSOR.MANUAL or PORT_ACCESSOR.BOT); returns previous port owner
 ```
 
+```javascript
+//wait until the c64 shows its ready cursor after reset
+await wasm_ready_after_reset();
+```
+
+```javascript
+//simulates an runstop restore key press
+wasm_runstop_restore();
+```
+
 
 # template for a game loop
 ```javascript
@@ -78,3 +88,6 @@ async function my_aim_and_shoot(port)
 
 alert('finished the script');
 ```
+
+
+
