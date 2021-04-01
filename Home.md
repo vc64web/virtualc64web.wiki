@@ -1,6 +1,5 @@
 ### introduction and overview
 - [[technical feature list write up |summary]]
-- [the source code](https://github.com/dirkwhoffmann/virtualc64web)
 
 ### preconfiguration and scripting API of vc64web for extending its use
 - [[simple hashtag preconfiguration|simple_preconfig]]
@@ -13,3 +12,4 @@
 
 ### the technical stack on which vc64web is built on 
 - [[APIs used and consumed by vc64web|technical_stack]]
+- [the source code of vc64web](https://github.com/dirkwhoffmann/virtualc64web)
