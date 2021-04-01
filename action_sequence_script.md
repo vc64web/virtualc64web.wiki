@@ -46,4 +46,4 @@ the number directly after the keyword loop expresses how often the loop has to b
 
 lets look this in real on vc64web 
 
-https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"title":"example","lang":"actionscript","script":"loop5{'F'=>j1fire1=>100ms=>j1fire0=>150ms}"}]}
+https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"title":"example","lang":"actionscript","script":"3000ms=>loop5{'F'=>j1fire1=>100ms=>j1fire0=>150ms}"}]}
