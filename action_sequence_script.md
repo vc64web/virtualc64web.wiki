@@ -2,7 +2,8 @@ scripting in vc64web can be expressed in two different languages. In javascript 
 
 If you don't like to bother with this simple script language and want directly get to the real complex javascript language then you should know that you can always write action-sequence-script in javascript too. 
 
-You do can this action("...put some action script in here...") 
+You do can this `action("...put some action script in here...")`
+
 e.g. javascript fire on joystick1 for 100ms expressed with a action-sequence-script call 
 ```javascript
   action('j1fire1=>100ms=>j1fire0'); 
@@ -10,27 +11,34 @@ e.g. javascript fire on joystick1 for 100ms expressed with a action-sequence-scr
 
 This chapter is about action-sequence-script.
 
-
-## single actions
-
-### a single keyboard action 
+### a single keyboard key action 
 simulates a keyboard press, 
-for example **B** for drop a bomb
+for example `B` for drop a bomb in a game
 
-### a keyboard action sequence 
+### a char sequence action 
 enclosed in single quotes like 'load"$",8,1' 
 
-### joystick controller
- j<number><direction><press/release>
-for example j1fire1 or j2down1 followed somewhen by a j2down0 
+### joystick controller action
+ `j<number><direction><press/release>`
 
+for example 
+`j1fire1` or `j2down1` followed somewhen by a `j2down0` 
 
+### time delay action
+`<number>ms` 
 
-## you can chain actions together with the => operator
+for example 
+
+`1000ms` for delaying 1 second
+
+### you can chain actions together with the => operator
 examples:
-j1fire1=>100ms=>j1fire0
 
-## simple loops
-simple loops expressed this way: loop5{j1fire1=>100ms=>j1fire0=>150ms} 
+`j1fire1=>100ms=>j1fire0`
 
-the number directly after the keyword loop expresses how often the loop has to be repeated 
+### simple loops
+simple loops are expressed in this way: 
+
+`loop5{j1fire1=>100ms=>j1fire0=>150ms}` 
+
+the number directly after the keyword loop expresses how often the loop has to be repeated
