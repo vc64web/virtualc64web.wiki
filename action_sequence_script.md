@@ -49,3 +49,7 @@ lets look this in real on vc64web
 https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"title":"example","run":true,"lang":"actionscript","script":"3000ms=>loop5{'F'=>j1fire1=>100ms=>j1fire0=>150ms}"}]}
 
 the script will wait 3 seconds and emit F keyboard press and a joystick1 fire press for 5 times
+
+of course this is a rather nonesense sequence of actions but it should give you the idea of how things work...
+
+Now you should be able to create an auto fire button and which triggers on a certain keypress.  
