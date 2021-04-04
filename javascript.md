@@ -35,12 +35,45 @@ wasm_runstop_restore();
 # template for a game loop
 ```javascript
 //repeats action until action button is pressed again
-while(not_stopped(this_id))
+while(still_active())
 {
   //do some action
   await action("A=>500ms"); // presses Keyboard 'A' and waits 500ms
 }
 ```
+
+another example shows a script that stops when you are pausing the emulator 
+
+```javascript
+while(still_active())
+{
+  if (is_running())
+  {
+    await action(`'${this_id}'`);  
+  }
+  await action("500ms");
+}
+```
+
+instead of writing the A letter on the C64-screen it will output the id of the button
+
+The script is still_active as long as the action button is visibily red. 
+
+ATTENTION: one thing to keep in mind is that all these scripts run in parallel. Yes it is a sort of multitasking, how can this be when javascript is executed singlethreaded only? Well ... it is like the cooperative multitasking of the early days of computing ... e.g. when task here action button script is going crazy and grabs all processing power for it alone then it will block the complete thread. The browser will stall. So you have to suspend your task with a sleep commando ...
+
+you can suspend your script with either 
+
+```javascript
+await action("20ms") 
+```
+
+or 
+
+```javascript
+await sleep(20);
+```
+
+to give to play well the cooperative multitasking game
 
 # example
 
