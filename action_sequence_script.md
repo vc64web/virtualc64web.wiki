@@ -1,4 +1,4 @@
-scripting in vc64web can be expressed in two different languages. In javascript for more complex scenarios and in _action-sequence-script_ a script language specifically designed for the basic needs of the c64 emulation. 
+scripting in vc64web can be expressed in two different languages. In [[javascript for more complex scenarios|javascript]] and in _action-sequence-script_ a script language specifically designed for the basic needs of the c64 emulation. 
 
 If you don't like to bother with this simple script language and want directly get to the real complex javascript language then you should know that you can always write action-sequence-script in javascript too. 
 
@@ -9,7 +9,7 @@ e.g. javascript fire on joystick1 for 100ms expressed with a action-sequence-scr
   action('j1fire1=>100ms=>j1fire0'); 
 ```
 
-This chapter is about action-sequence-script.
+This chapter is about the simpler action-sequence-script.
 
 ### a single keyboard key action 
 simulates a keyboard press, 
@@ -21,8 +21,16 @@ enclosed in single quotes like 'load"$",8,1'
 ### joystick controller action
  `j<number><direction><press/release>`
 
-for example 
-`j1fire1` or `j2down1` followed somewhen by a `j2down0` 
+number = 1 or 2
+direction = up, down, left, right
+press/release = 1/0 
+
+for example moving joystick2 right/up for one second
+j2right1=>j2up1=>1000ms=>j2right0=>j2up0
+
+for example fire and down:  
+`j1fire1`, `j1down1` followed somewhen by a `j1down0` 
+
 
 ### time delay action
 `<number>ms` 
