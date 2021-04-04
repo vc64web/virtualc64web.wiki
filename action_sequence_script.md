@@ -26,7 +26,7 @@ direction = up, down, left, right
 press/release = 1/0 
 
 for example moving joystick2 right/up for one second
-j2right1=>j2up1=>1000ms=>j2right0=>j2up0
+`j2right1=>j2up1=>1000ms=>j2right0=>j2up0`
 
 for example fire and down:  
 `j1fire1`, `j1down1` followed somewhen by a `j1down0` 
