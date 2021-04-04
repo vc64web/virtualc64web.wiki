@@ -59,7 +59,7 @@ instead of writing the A letter on the C64-screen it will output the id of the b
 
 The script is still_active as long as the action button is visibily red. 
 
-ATTENTION: one thing to keep in mind is that all these scripts run in parallel. Yes it is a sort of multitasking, how can this be when javascript is executed singlethreaded only? Well ... it is like the cooperative multitasking of the early days of computing ... e.g. when task here action button script is going crazy and grabs all processing power for it alone then it will block the complete thread. The browser will stall. So you have to suspend your task with a sleep commando ...
+**_ATTENTION: one thing to keep in mind is that all these scripts run in parallel. Yes it is a sort of multitasking, how can this be when javascript is executed singlethreaded only? Well ... it is like the cooperative multitasking of the early days of computing ... e.g. when task here action button script is going crazy and grabs all processing power for it alone then it will block the complete thread. The browser will stall. So you have to suspend your task with a sleep commando ..._**
 
 you can suspend your script with either 
 
