@@ -6,6 +6,7 @@
 - [[preconfig with JSON notation|json_preconfig]]
 - [[using direct start links for sharing on social media|direct_start]]
 - [[using the web player for embedding and controlling vc64web inside another webpage|vc64webplayer]]
+- [[preloading the web player with specific system roms|vc64webplayer_roms]]
 - [[preconfig of scripts and buttons|preconfig]]
 - [[scripting support for simple tasks|action_sequence_script]]
 - [[scripting support for complex tasks like programming a game specific AI|javascript]]
