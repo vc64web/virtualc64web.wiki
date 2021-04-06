@@ -73,6 +73,7 @@ like so
 ```html
 <script>
   floppy_base64_encoded='l6q...g=='; //the bas64 string has been shortened
+  ...
 </script>
 ```
 
@@ -81,6 +82,7 @@ and then you use them in the `samesite_file` of the vc64web_player before the lo
 ```javascript
 vc64web_player.samesite_file={
   floppy_rom_base64:floppy_base64_encoded,
+  ...
 };
 ```
 
