@@ -42,7 +42,11 @@ also we preconfig
 with
 
 ```javascript
-let config={dialog_on_missing_roms:false,dialog_on_disk:false,navbar:false};
+let config={
+  dialog_on_missing_roms:false,
+  dialog_on_disk:false,
+  navbar:false
+};
 ```
 
 
