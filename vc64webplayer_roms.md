@@ -2,10 +2,10 @@ normally the emulator is loaded out of the box with openROMS but it does not inc
 
 this chapter explains how to preload the emulator with your own roms if you like ... 
 
-In case you have not yet read the chapter [[using the web player for embedding and controlling vc64web inside another webpage|vc64webplayer]]. You should read that one first before cntinue reading here.
+In case you have not yet read the chapter [[using the web player for embedding and controlling vc64web inside another webpage|vc64webplayer]]. You should read that one first before continue reading here.
  
 
-you can preload urls or you can preload base64 strings
+you can preload `urls` or you can preload the roms as `base64 encoded strings`
 
 lets go with urls first
 
@@ -55,5 +55,28 @@ style="width:60vw" src="my_demo.gif"
 onclick="let config={dialog_on_missing_roms:false,dialog_on_disk:false,navbar:false}; vc64web_player.samesite_file={floppy_rom_url:floppy_url,basic_rom_url:basic_url,kernal_rom_url:kernal_url,charset_rom_url:charset_url,url:file_url,name:'my_demo.d64'};vc64web_player.load(this,encodeURIComponent(JSON.stringify(config)));return false;"		
 />
 </div>
+```
+
+
+
+
+for base64 encoded strings you just 
+
+### step 1 define the variables which hold the base64 encoded roms
+
+like so 
+
+```html
+<script>
+  floppy_base64_encoded='l6q...g=='; //the bas64 string has been shortened
+</script>
+```
+
+and then you use them in the `samesite_file` of the vc64web_player before the load command
+
+```javascript
+vc64web_player.samesite_file={
+  floppy_rom_base64:floppy_base64_encoded,
+};
 ```
 
