@@ -183,3 +183,8 @@ https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example5.html
 
 
 something still unclear or not working ? get in touch with us...
+
+
+If you have mastered this chapter then you might be interested in the next chapter
+
+[[preloading the web player with your specific system roms|vc64webplayer_roms]]
