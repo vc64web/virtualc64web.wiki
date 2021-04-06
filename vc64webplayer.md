@@ -57,7 +57,14 @@ we do this by adding a `onclick=" ... do some stuff ..."` attribute to the image
 <img 
   id="my_preview_pic_123" 
   src="..." 
-  onclick="vc64web_player.load(this, '#openROMS=true#navbar=hidden#wide=true#border=0.3#port2=true', 'http://dirkwhoffmann.github.io/virtualc64web/doc/media/wolfling14.prg');return false;" 
+  onclick="
+    vc64web_player.load(
+       this, 
+       '#openROMS=true#navbar=hidden#wide=true#border=0.3#port2=true', 
+       'http://dirkwhoffmann.github.io/virtualc64web/doc/media/wolfling14.prg'
+    );
+    return false;
+  " 
 />
 ```
 
@@ -87,7 +94,22 @@ we do this by adding a `ontouchstart="... do some stuff..."` attribute to the im
   id="my_preview_pic_123" 
   src="..." 
   ontouchstart="touched=true"
-  onclick="let touch=(typeof touched!='undefined')?touched:false;touched=false;let config={touch:touch,openROMS:true,navbar:false,wide:true,border:0.3,port2:true,url:'http://dirkwhoffmann.github.io/virtualc64web/doc/media/wolfling14.prg'}; vc64web_player.load(this,encodeURIComponent(JSON.stringify(config)));return false;"		
+  onclick="
+    let touch=(typeof touched!='undefined')?touched:false;
+    touched=false;
+    let config=
+    {
+      touch:touch,
+      openROMS:true,
+      navbar:false,
+      wide:true,
+      border:0.3,
+      port2:true,
+      url:'http://dirkwhoffmann.github.io/virtualc64web/doc/media/wolfling14.prg'
+    }; 
+    vc64web_player.load(this,encodeURIComponent(JSON.stringify(config)));
+    return false;
+  "		
 />
 ```
 
@@ -146,7 +168,26 @@ lets use the samesite loading for our example
 <img 
 style="width:60vw" src="../images/wolfling.gif" 
 ontouchstart="touched=true"
-onclick="let touch=(typeof touched!='undefined')?touched:false;touched=false;let config={touch:touch,openROMS:true,navbar:false,wide:true,border:0.3,port2:true}; vc64web_player.samesite_file={url:'https://dirkwhoffmann.github.io/virtualc64web/doc/media/wolfling14.prg',name:'samesite_wolfling.prg'};vc64web_player.load(this,encodeURIComponent(JSON.stringify(config)));return false;"		
+onclick="
+  let touch=(typeof touched!='undefined')?touched:false;
+  touched=false;
+  let config=
+  {
+    touch:touch,
+    openROMS:true,
+    navbar:false,
+    wide:true,
+    border:0.3,
+    port2:true
+  };
+  vc64web_player.samesite_file=
+  {
+    url:'https://dirkwhoffmann.github.io/virtualc64web/doc/media/wolfling14.prg',
+    name:'samesite_wolfling.prg'
+  };
+  vc64web_player.load(this,encodeURIComponent(JSON.stringify(config)));
+  return false;
+"		
 />
 ```
 
