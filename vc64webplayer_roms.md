@@ -1,6 +1,6 @@
-normally the emulator is loaded out of the box with openROMS but these do not include a 1541.rom which is needed for .d64 files. 
+normally the vc64web emulator fetches its roms automatically from the openROMS website, but these do not include a 1541.rom which is needed for .d64 files. The rom-dialog UI is a way that lets the user choose his own roms. But there could be situations where you want to automatically preload with your own specific set of roms.
 
-this chapter explains how to preload the emulator with your own specific roms ... 
+so this chapter explains how to preload the emulator with your own specific roms ... 
 
 In case you have not yet read the chapter [[using the web player for embedding and controlling vc64web inside another webpage|vc64webplayer]]. You should read that one first before continue reading here.
  
