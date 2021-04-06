@@ -1,0 +1,56 @@
+normally the emulator is loaded out of the box with openROMS but it does not include a 1541.rom for example
+
+this chapter explains how to preload the emulator with your own roms if you like ...
+
+you can preload urls or you can preload base64 strings
+
+lets go with urls first
+
+### step 1 define the urls
+
+```html
+<script>
+  file_url='http://my-site.de/my_demo.d64';
+  floppy_url='http://my-site.de/floppy.rom';
+  kernal_url='http://my-site.de/kernal.rom';
+  basic_url='http://my-site.de/basic.rom';
+  charset_url='http://my-site.de/charset.rom';
+</script>
+```
+
+### step2 define the player to preload these system roms files into the sockets of the vc64web
+
+you do this with 
+```javascript
+vc64web_player.samesite_file={
+  floppy_rom_url:floppy_url,
+  basic_rom_url:basic_url,
+  kernal_rom_url:kernal_url,
+  charset_rom_url:charset_url,
+  url:file_url,name:'my_demo.d64'
+};
+```
+
+also we preconfig 
+* to not show dialogs when no rom has been loaded yet
+* to not show dialogs when disk has been inserted, so forcing the user to type `load"$",8` by himself
+* to hide the navbar menu
+
+with
+
+```javascript
+let config={dialog_on_missing_roms:false,dialog_on_disk:false,navbar:false};
+```
+
+
+here is the complete code
+
+```html
+<div>
+<img 
+style="width:60vw" src="my_demo.gif" 
+onclick="let config={dialog_on_missing_roms:false,dialog_on_disk:false,navbar:false}; vc64web_player.samesite_file={floppy_rom_url:floppy_url,basic_rom_url:basic_url,kernal_rom_url:kernal_url,charset_rom_url:charset_url,url:file_url,name:'my_demo.d64'};vc64web_player.load(this,encodeURIComponent(JSON.stringify(config)));return false;"		
+/>
+</div>
+```
+
