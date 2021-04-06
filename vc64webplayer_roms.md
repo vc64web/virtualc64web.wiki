@@ -1,6 +1,6 @@
-normally the emulator is loaded out of the box with openROMS but it does not include a 1541.rom for example
+normally the emulator is loaded out of the box with openROMS but these do not include a 1541.rom which is needed for .d64 files. 
 
-this chapter explains how to preload the emulator with your own roms if you like ... 
+this chapter explains how to preload the emulator with your own specific roms ... 
 
 In case you have not yet read the chapter [[using the web player for embedding and controlling vc64web inside another webpage|vc64webplayer]]. You should read that one first before continue reading here.
  
@@ -83,9 +83,9 @@ return false;
 
 
 
-for base64 encoded strings you just 
+### If you like to use base64 encoded roms inside your html page follow this way
 
-### step 1 define the variables which hold the base64 encoded roms
+first define the variables which hold the base64 encoded roms
 
 like so 
 
