@@ -1,6 +1,9 @@
 normally the emulator is loaded out of the box with openROMS but it does not include a 1541.rom for example
 
-this chapter explains how to preload the emulator with your own roms if you like ...
+this chapter explains how to preload the emulator with your own roms if you like ... 
+
+In case you have not yet read the chapter [[using the web player for embedding and controlling vc64web inside another webpage|vc64webplayer]]. You should read that one first before cntinue reading here.
+ 
 
 you can preload urls or you can preload base64 strings
 
