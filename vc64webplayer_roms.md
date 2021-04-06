@@ -56,7 +56,26 @@ here is the complete code
 <div>
 <img 
 style="width:60vw" src="my_demo.gif" 
-onclick="let config={dialog_on_missing_roms:false,dialog_on_disk:false,navbar:false}; vc64web_player.samesite_file={floppy_rom_url:floppy_url,basic_rom_url:basic_url,kernal_rom_url:kernal_url,charset_rom_url:charset_url,url:file_url,name:'my_demo.d64'};vc64web_player.load(this,encodeURIComponent(JSON.stringify(config)));return false;"		
+onclick="
+let config=
+{
+  dialog_on_missing_roms:false,
+  dialog_on_disk:false,
+  navbar:false
+};
+
+vc64web_player.samesite_file=
+{
+  floppy_rom_url:floppy_url,
+  basic_rom_url:basic_url,
+  kernal_rom_url:kernal_url,
+  charset_rom_url:charset_url,
+  url:file_url,name:'my_demo.d64'
+};
+
+vc64web_player.load(this,encodeURIComponent(JSON.stringify(config)));
+return false;
+"		
 />
 </div>
 ```
