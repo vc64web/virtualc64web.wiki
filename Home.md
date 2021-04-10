@@ -9,7 +9,7 @@
 - [[scripting support for simple tasks|action_sequence_script]]
 - [[scripting support for complex tasks like programming a game specific AI|javascript]]
 
-the webplayer for embedding and controlling vc64web inside another webpage
+ _concerning the separate webplayer (for embedding vc64web inside another webpage)_
 - [[using the web player for embedding and controlling vc64web inside another webpage|vc64webplayer]]
 - [[preloading the web player with specific system roms|vc64webplayer_roms]]
 - [[send scripts into the emulator via the webplayer|vc64webplayer_advanced_scripting]]
