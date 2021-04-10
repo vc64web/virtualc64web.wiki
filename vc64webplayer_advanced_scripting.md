@@ -1,3 +1,31 @@
+ok now you have integrated vc64web via the webplayer on your html page ...
+ 
+sometimes you want to execute something inside the emulator which is triggered from user action on your page 
+
+### for example a link 
+
+you like to click a link on your html text and want something to happen inside the c64 virtual machine.
+
+the webplayer offers the `exec` method for this. 
+
+this method takes a function as an argument...
+
+for simple example
+
+
+```html
+<script>
+function write_hello() { 
+   action(`'hello world'`);
+}
+</script>
+
+<a href="#" onclick="vc64web_player.exec(write_hello);"> type hello inside the c64 </a>
+```
+
+
+lets look this more complex example
+
 
 ```html
 <script>
@@ -13,5 +41,5 @@ async function write_with_type_errors() {
  await action(`3000ms=>'r'=>800ms=>'u'=>400ms=>'n'=>Enter`);
 };
 </script>
-<a href="#" onclick="vc64web_player.exec(schreib_mit_fehlern);"> type with a type error </a>
+<a href="#" onclick="vc64web_player.exec(write_with_type_errors);"> type with a type error </a>
 ```
