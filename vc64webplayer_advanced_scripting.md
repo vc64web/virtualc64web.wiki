@@ -1,6 +1,6 @@
 ok now you have integrated vc64web via the webplayer on your html page ...
  
-🤔 sometimes you want to execute something inside the emulator which is triggered from user action on your page 
+🤔 sometimes you want to execute something inside the emulator which is triggered from the users interaction on your page 
 
 ### for example an action link 🤓 
 
