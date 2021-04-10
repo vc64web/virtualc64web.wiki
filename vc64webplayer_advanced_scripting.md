@@ -1,16 +1,16 @@
 ok now you have integrated vc64web via the webplayer on your html page ...
  
-sometimes you want to execute something inside the emulator which is triggered from user action on your page 
+🤔 sometimes you want to execute something inside the emulator which is triggered from user action on your page 
 
-### for example a link 
+### for example an action link 🤓 
 
-you like to click a link on your html text and want something to happen inside the c64 virtual machine.
+image you like to click a link on your html page and want as a result something to happen inside the c64 virtual machine.
 
 the webplayer offers the `exec` method for this. 
 
-this method takes a function as an argument...
+this method takes a function as an argument `exec(your_function)`
 
-for simple example
+a hello worls example
 
 
 ```html
