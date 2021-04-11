@@ -13,6 +13,7 @@
 - [[using the web player for embedding and controlling vc64web inside another webpage|vc64webplayer]]
 - [[preloading the web player with specific system roms|vc64webplayer_roms]]
 - [[send scripts into the emulator via the webplayer|vc64webplayer_advanced_scripting]]
+- [[custmizing the icon bar at the bottom of the webplayer|vc64webplayer_customizing]]
 
 ### the technical stack on which vc64web is built on 
 - [[APIs used and consumed by vc64web|technical_stack]]
