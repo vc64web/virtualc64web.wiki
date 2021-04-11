@@ -11,6 +11,9 @@ when vc64web sees a URL like #http... it will stop with the setting processing a
 `openROMS=true`
 this will boot into openROMS without any question when no ROMs installed
 
+`SID=6581` or `SID=8580`
+ for setting the version of the Sound Interface Device
+
 `2ndSID=d420`
 d420 is an example any other address will do
 
@@ -29,6 +32,11 @@ then vc64web will select a touch joystick in port2, instead of the keyboard
 `dark=false` 
 starts forces vc64web to start in light mode, regardless of the saved preferences of the user. This is particulary useful when using the player to embed vc64web on light themed web pages...
 
+`dialog_on_missing_roms=false`
+to supress the rom dialog when floppy rom is missing
+
+`dialog_on_disk=false`
+to surpess the disk dialog when an d64 or g64 will be inserted
 
 
 see here how it looks like:
