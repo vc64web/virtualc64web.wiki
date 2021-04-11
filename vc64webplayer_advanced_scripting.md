@@ -20,7 +20,7 @@ function write_hello() {
 }
 </script>
 
-<a href="#" onclick="vc64web_player.exec(write_hello);"> 
+<a href="javascript:vc64web_player.exec(write_hello);"> 
   type hello inside the c64 
 </a>
 ```
@@ -43,7 +43,7 @@ async function write_with_type_errors() {
  await action(`3000ms=>'r'=>800ms=>'u'=>400ms=>'n'=>Enter`);
 };
 </script>
-<a href="#" onclick="vc64web_player.exec(write_with_type_errors);"> 
+<a href="javascript:vc64web_player.exec(write_with_type_errors);"> 
   type with a type error 
 </a>
 ```
