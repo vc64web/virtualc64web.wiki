@@ -12,12 +12,24 @@ there are the following icon ids
 * `btn_overlay`
 * `btn_open_in_extra_tab`
 
-be aware that
+for example like so 
+
+```html
+<style>
+  #stop_icon {
+    display: none;
+  }
+</style>
+```
+
+
+also be aware that there are two icons that are not visible by default
 * the `btn_zip` will be shown only when a zip file is loaded
 * the `btn_reset` will not be shown by default
 
 
-to make the btn_reset visible you have to set the `show_reset_icon` before calling `load`
+
+to make the `btn_reset` visible you have to set the `show_reset_icon` before calling `load`
 
 set 
 
