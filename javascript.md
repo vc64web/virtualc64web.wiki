@@ -26,6 +26,15 @@ function set_port_owner(1..2,PORT_ACCESSOR.MANUAL or PORT_ACCESSOR.BOT); returns
 await wasm_ready_after_reset();
 ```
 
+
+```javascript
+//waits after a load"*",8,1 until the IEC bus is free and the c64 is ready to accept typing again
+await disk_loading_finished();
+//so that one can type run
+await action("'run'=>Enter");
+```
+
+
 ```javascript
 //simulates in the correct order a runstop restore key press
 wasm_runstop_restore();
