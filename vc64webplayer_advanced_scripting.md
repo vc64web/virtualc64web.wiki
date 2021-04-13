@@ -40,10 +40,11 @@ async function write_with_type_errors() {
    await action("100ms");
  } 
  await action(`'"'=>400ms=>'$"'=>500ms=>',8'=>800ms=>loop6{ArrowLeft=>99ms}=>'d'=>loop5{ArrowRight=>99ms}=>Enter`);
+ await disk_loading_finished();
  await action(`3000ms=>'r'=>800ms=>'u'=>400ms=>'n'=>Enter`);
 };
 </script>
 <a href="javascript:vc64web_player.exec(write_with_type_errors);"> 
-  type with a type error 
+  type like a user with type errors 
 </a>
 ```
