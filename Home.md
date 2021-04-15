@@ -14,6 +14,9 @@
 - [[preloading the web player with specific system roms|vc64webplayer_roms]]
 - [[send scripts into the emulator via the webplayer|vc64webplayer_advanced_scripting]]
 - [[customizing the icon bar at the bottom of the webplayer|vc64webplayer_customizing]]
+- [[how to preload customizing the icon bar at the bottom of the webplayer|vc64webplayer_customizing]]
+- [[how to preload original system roms and autostart a .d64 title|vc64webplayer_d64]]
+
 
 ### the technical stack on which vc64web is built on 
 - [[APIs used and consumed by vc64web|technical_stack]]
