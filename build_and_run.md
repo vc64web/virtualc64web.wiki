@@ -12,5 +12,4 @@ _note_: start.sh starts an webserver with URL base path pointing to the folder w
 
 
 * `make clean`    cleans the build
-* `make publish`  copies only those files which are needed by the browser to run into a separate PUBLISH_FOLDER
-* the PUBLISH_FOLDER is defined inside the Makefile
+* `make publish`  copies only those files which are needed by the browser to run into a separate PUBLISH_FOLDER. The PUBLISH_FOLDER is defined inside the Makefile.
