@@ -2,7 +2,7 @@
 * install [emsdk](https://emscripten.org/docs/getting_started/downloads.html) 
 * clone this repository into a folder 
 * cd into that folder
-* copy c64-roms (four .bin files) into subfolder roms (this is optional ... missing roms can be loaded into emulator while running it)
+* optional: copy c64-roms (four .bin files) into subfolder roms (this is optional ... missing roms can be loaded into emulator while running it)
 * `make` 
 * `make main`
 * `./start.sh`
