@@ -21,3 +21,4 @@
 ### the technical stack on which vc64web is built on 
 - [[APIs used and consumed by vc64web|technical_stack]]
 - [the source code of vc64web](https://github.com/dirkwhoffmann/virtualc64web)
+- [[how to build yourself and run it in a browser|build_and_run]]
