@@ -44,6 +44,19 @@ examples:
 
 `j1fire1=>100ms=>j1fire0`
 
+
+
+
+### precise control e.g. process correctly the touchstart/touchend of an action button 
+when the action buttons are locked via the settings dialog then vc64web can behave more precisly to the users actions. That is when touching an action button the script is immediatly started and when lifting the finger from the action button this is registered too ... This all does not work when the actionbuttons are not locked, because they have to detect the dragging and haptic touch (long press) gestures then. 
+
+in locked mode you can for example simulate correctly a left flipper key with an actionbutton with the following script
+
+presscommodore=>await_action_button_released=>releasecommodore
+
+immediatly when a touch on the action button starts the script is called which triggers the commodore key press and then it waits until the user is lifting the finger from it. At the end the commodore key is released.
+
+
 ### simple loops
 simple loops are expressed in this way: 
 
