@@ -12,7 +12,7 @@ Well, to integrate the player into your webpage follow three steps
 locate the end of the `<head>` element of your webpage and insert the following script element
 
 ```html
-<script src="https://dirkwhoffmann.github.io/virtualc64web/js/vc64web_player.js"></script>
+<script src="https://vc64web.github.io/js/vc64web_player.js"></script>
 ```
 
 this will include the functionality to spawn the emulator into an element of your web page
@@ -61,7 +61,7 @@ we do this by adding a `onclick=" ... do some stuff ..."` attribute to the image
     vc64web_player.load(
        this, 
        '#openROMS=true#navbar=hidden#wide=true#border=0.3#port2=true', 
-       'http://dirkwhoffmann.github.io/virtualc64web/doc/media/wolfling14.prg'
+       'http://vc64web.github.io/doc/media/wolfling14.prg'
     );
     return false;
   " 
@@ -105,7 +105,7 @@ we do this by adding a `ontouchstart="... do some stuff..."` attribute to the im
       wide:true,
       border:0.3,
       port2:true,
-      url:'http://dirkwhoffmann.github.io/virtualc64web/doc/media/wolfling14.prg'
+      url:'http://vc64web.github.io/doc/media/wolfling14.prg'
     }; 
     vc64web_player.load(this,encodeURIComponent(JSON.stringify(config)));
     return false;
@@ -137,7 +137,7 @@ First it is easy to grant CORS if you can alter the http-response header when se
 
 or 
 
-`Access-Control-Allow-Origin: https://dirkwhoffmann.github.io/`
+`Access-Control-Allow-Origin: https://vc64web.github.io/`
 
 Also if your webpage is hosted at github.io then these headers are set by default. Hosting a website at github.io with gh-pages is free for github users.)
 
@@ -182,7 +182,7 @@ onclick="
   };
   vc64web_player.samesite_file=
   {
-    url:'https://dirkwhoffmann.github.io/virtualc64web/doc/media/wolfling14.prg',
+    url:'https://vc64web.github.io/doc/media/wolfling14.prg',
     name:'samesite_wolfling.prg'
   };
   vc64web_player.load(this,encodeURIComponent(JSON.stringify(config)));
