@@ -48,3 +48,8 @@ async function write_with_type_errors() {
   type like a user with type errors 
 </a>
 ```
+
+
+the next chapter is easy ! Like to learn more ?
+
+[[customizing the icon bar at the bottom of the webplayer|vc64webplayer_customizing]]
