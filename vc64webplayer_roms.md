@@ -105,5 +105,7 @@ vc64web_player.samesite_file={
 };
 ```
 
+
 maybe you like to see the next excerise ? We like to talk with the emulator ....
+
 [[send scripts into the emulator via the webplayer|vc64webplayer_advanced_scripting]]
