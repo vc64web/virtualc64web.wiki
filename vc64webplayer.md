@@ -70,7 +70,7 @@ we do this by adding a `onclick=" ... do some stuff ..."` attribute to the image
 
 lets try this example in a browser 
 
-https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example.html
+https://vc64web.github.io/doc/wiki/player_example.html
 
 
 that was the most straight forward integration. The joystick port 2 has been linked to the cursor direction keys and the space key for joystick fire. (_hint: You can try yourself when saving that html page on your filesystem editing it as you like and open it with your browser._) 
@@ -119,7 +119,7 @@ _the JSON notation is described in [[preconfig with JSON notation|json_preconfig
 
 lets try the touchscreen sensitiv version now on a touchscreen browser 
 
-https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example2.html
+https://vc64web.github.io/doc/wiki/player_example2.html
  
 
 ### It does not load my c64-program 😱! 
@@ -195,7 +195,7 @@ the difference is that the c64 program is now loaded from the javascript of your
 
 lets try this now in a browser 
 
-https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example3.html
+https://vc64web.github.io/doc/wiki/player_example3.html
 
 ### I can not upload files ... I can only edit my HTML page ...
 
@@ -217,10 +217,10 @@ vc64web_player.samesite_file={
 ```
 
 see the example for passing a binary program
-https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example4.html
+https://vc64web.github.io/doc/wiki/player_example4.html
 
 and here the example for passing a c64 programm encoded in a base64 string
-https://dirkwhoffmann.github.io/virtualc64web/doc/wiki/player_example5.html
+https://vc64web.github.io/doc/wiki/player_example5.html
 
 
 something still unclear or not working ? get in touch with us...
