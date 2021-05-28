@@ -16,8 +16,11 @@
 - [[customizing the icon bar at the bottom of the webplayer|vc64webplayer_customizing]]
 - [[how to preload original system roms and autostart a .d64 title|vc64webplayer_d64]]
 
+ _concerning building a standalone package_
+- [[how to build the vc64web emulator files yourself and run it in a browser|build_and_run]]
+- [[how to build a standalone version of your c64 prg and run it in the browser using the player|build_player_and_run]]
+
 
 ### the technical stack on which vc64web is built on 
 - [[APIs used and consumed by vc64web|technical_stack]]
 - [the source code of vc64web](https://github.com/dirkwhoffmann/virtualc64web)
-- [[how to build the files yourself and run it in a browser|build_and_run]]
