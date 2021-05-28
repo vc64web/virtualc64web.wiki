@@ -23,4 +23,4 @@ _create a standalone package which contain all files to run your C64 program_
 
 ### the technical stack on which vc64web is built on 
 - [[APIs used and consumed by vc64web|technical_stack]]
-- [the source code of vc64web](https://github.com/dirkwhoffmann/virtualc64web)
+- [the source code of vc64web](https://github.com/vc64web/virtualc64web)
