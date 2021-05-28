@@ -29,3 +29,10 @@ these are effectively the files on https://github.com/vc64web/vc64web.github.io 
 
 * ...
 
+
+
+
+
+you might want to know how to package that all up and bundle it with your favourite C64 title ... then head to the next chapter
+
+[[how to build a standalone version of your c64 prg and run it in the browser using the player|build_player_and_run]] 
