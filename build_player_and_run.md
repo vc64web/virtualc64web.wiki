@@ -9,10 +9,13 @@ look out for the `run.html` file.
 
 It contains a small block of HTML-code which launches a C64-program, with various typical parameters ...
 
+unmodified it looks like this https://vc64web.github.io/run.html
+
 You can edit it as you like ... especially set different parameters as described here in the wiki.
 
 You can integrate the content of this file in your own existing html file or you can use it as a template and add your content to this file.
 
-if you are done then put all the files on your web server and browse run.html
+if you are done then put all the files on your web server and browse run.html  
+
 
 Attention: if you downloaded the precompiled files then make sure to do some cleanup ... delete the complete doc folder ... as it contains doc files for vc64web.
