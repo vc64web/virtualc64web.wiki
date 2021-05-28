@@ -1,6 +1,6 @@
 in the last chapter you learned how to compile and build the emulator files yourself from the scratch
 
-you can also skip this and just clone or download a zip-file of the already compiled files at http://github.com/vc64web.github.io
+you can also skip this and just clone or download a zip-file of the already compiled files at https://github.com/vc64web/vc64web.github.io
 
 
 extract the zip file of the download (in case you skipped the last chapter) or use the content of the publish folder from the previous chapter.
