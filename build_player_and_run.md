@@ -1,8 +1,9 @@
 in the last chapter you learned how to compile and build the emulator files yourself from the scratch
 
-you can also skip this and just clone or download a zip-file of the already compiled and builded files at http://github.com/vc64web.github.io
+you can also skip this and just clone or download a zip-file of the already compiled files at http://github.com/vc64web.github.io
 
-extract the zip file 
+
+extract the zip file of the download (in case you skipped the last chapter) or use the content of the publish folder from the previous chapter.
 
 look out for the `run.html` file. 
 
@@ -12,7 +13,6 @@ You can edit it as you like ... especially set different parameters as described
 
 You can integrate the content of this file in your own existing html file or you can use it as a template and add your content to this file.
 
-if you are ready put all the files on your web server and browse run.html
+if you are done then put all the files on your web server and browse run.html
 
-and if you are finished to start your program better delete the complete doc folder ... as it contains doc files for vc64web
-
+Attention: if you downloaded the precompiled files then make sure to do some cleanup ... delete the complete doc folder ... as it contains doc files for vc64web.
