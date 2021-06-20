@@ -109,3 +109,6 @@ vc64web_player.samesite_file={
 maybe you like to see the next chapter ? We like to talk with the emulator ....
 
 [[send scripts into the emulator via the webplayer|vc64webplayer_advanced_scripting]]
+
+
+or you just missed here how to autoload/autorun any file from the disk ? then you may want to jump directly to [[how to preload original system roms and autostart a .d64 title|vc64webplayer_d64]] 
