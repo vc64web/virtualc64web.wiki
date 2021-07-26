@@ -38,7 +38,7 @@ what about to auto load and auto run a disk ? Yes we can do this easily by scrip
 
 first our autoload/autorun script is this 
 
-```html
+```javascript
 async function load_from_inserted_disk(prg_or_dir)
 {
   if(prg_or_dir != null)
@@ -61,7 +61,7 @@ async function load_from_inserted_disk(prg_or_dir)
 
 and second do we add this script to the config object before we load the emulator with vc64web_player.load
 
-```html
+```javascript
   any_prg_from_that_disk='myprogram'; // the name of the program on the disk you like to start
   config.buttons= [{
     run: true, 
