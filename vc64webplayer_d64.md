@@ -1,6 +1,6 @@
 how to preload other roms than the open roms you have learned already in chapter [[preloading the web player with specific system roms|vc64webplayer_roms]]
 
-also in that chapter you know that you could add a arbitrary .d64 diskfile ....
+also in that chapter you know that you could add an arbitrary .d64 diskfile ....
 
 like so 
 
