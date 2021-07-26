@@ -4,7 +4,7 @@ ok now you have integrated vc64web via the webplayer on your html page ...
 
 ### for example an action link 🤓 
 
-image you like to click a link on your html page and want as a result something to happen inside the c64 virtual machine.
+imagine you like to click a link on your html page and want as a result something to happen inside the c64 virtual machine.
 
 the webplayer offers the `exec` method for this. 
 
