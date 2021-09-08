@@ -9,7 +9,7 @@ some highlighted features:
 * free definable action buttons with own javascript action scripts for creating bot controller support (e.g. aimbots, auto defense bot, etc...)   
 * snaphot saving to the local browser web storage ...
 * supports multivolumne titles in zip archives
-* supports direct start ... a link to a C64 file (zip, d64, ...) as an call parameter (e.g.  https://dirkwhoffmann.github.io/virtualc64web/#http://csdb.dk/getinternalfile.php/205771/CopperBooze.prg ) 
+* supports direct start ... a link to a C64 file (zip, d64, ...) as an call parameter (e.g.  https://vc64web.github.io/#http://csdb.dk/getinternalfile.php/205771/CopperBooze.prg ) 
 * supports dragging of CSDB-Download and Release-Links from CSDb.dk website browser window into the vc64web browser window ...
 
 
