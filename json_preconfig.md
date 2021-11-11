@@ -10,10 +10,10 @@ one exception is the hashtag preconfig for the second SID ... as 2ndSID is no va
 
 example of auto starting 
 
-https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"wide":true,"border":false,"url":"http://csdb.dk/getinternalfile.php/205484/elite-code-mechanics.prg"}
+https://vc64web.github.io/#{"openROMS":true,"wide":true,"border":false,"url":"http://csdb.dk/getinternalfile.php/205484/elite-code-mechanics.prg"}
 
 example of an autorun script
 
-https://dirkwhoffmann.github.io/virtualc64web/#{"openROMS":true,"buttons":[{"run":true,"script":"await%20wasm_ready_after_reset();action(`'helloworld'`)"}]}
+https://vc64web.github.io/#{"openROMS":true,"buttons":[{"run":true,"script":"await%20wasm_ready_after_reset();action(`'helloworld'`)"}]}
 
 
