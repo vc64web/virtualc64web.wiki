@@ -1,5 +1,5 @@
 c64web uses Emscripten as development toolchain 
-- [[short Emscripten Toolchain how to|Emscripten]]
+- [[short emscripten tool chain how-to|Emscripten]]
 
 external APIs that vc64web relies on
 - for compiling C/C++ and the use of SDL2 we use Emscripten 
