@@ -2,7 +2,7 @@ the vc64web can be preconfigured in a simple hashtag key value notation. For mor
 
 for the simple hashtag notation, the setting has to be right after the emulator address
 
-https://dirkwhoffmann.github.io/virtualc64web/
+https://vc64web.github.io/
 
 we add each setting with a # like `#setting1=anything` ...
 
@@ -42,9 +42,9 @@ to surpess the disk dialog when an d64 or g64 will be inserted
 see here how it looks like:
 
 dual SID preconfig
-https://dirkwhoffmann.github.io/virtualc64web/#openROMS=true#2ndSID=d420#navbar=hidden#http://csdb.dk/getinternalfile.php/206403/to_norah.prg
+https://vc64web.github.io/#openROMS=true#2ndSID=d420#navbar=hidden#http://csdb.dk/getinternalfile.php/206403/to_norah.prg
 
 joystick port preconfig
-https://dirkwhoffmann.github.io/virtualc64web/#openROMS=true#port1=true#http://csdb.dk/getinternalfile.php/207233/joytester.prg
+https://vc64web.github.io/#openROMS=true#port1=true#http://csdb.dk/getinternalfile.php/207233/joytester.prg
 
-https://dirkwhoffmann.github.io/virtualc64web/#openROMS=true#port2=true#http://csdb.dk/getinternalfile.php/207233/joytester.prg
+https://vc64web.github.io/#openROMS=true#port2=true#http://csdb.dk/getinternalfile.php/207233/joytester.prg
