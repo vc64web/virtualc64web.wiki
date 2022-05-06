@@ -7,3 +7,4 @@ external APIs that vc64web relies on
 - for ui design we use https://www.w3schools.com/bootstrap4/default.asp
 - for code editing of scripts inside vc64web we use codemirror editor
 - for the virtual joystick implementation we adapted this https://github.com/jeromeetienne/virtualjoystick.js
+- for unzip we use JSZip lib
