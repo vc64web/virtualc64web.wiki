@@ -22,7 +22,7 @@ https://github.com/dirkwhoffmann/vAmiga/issues/291
 * cd into that folder
 * copy c64-roms (four .bin files) into subfolder roms (this is optional ... roms can be loaded into emulator while running)
 * make 
-* make main
+* make bin
 * ./start.sh
 * open your browser and head to http://localhost:8080/
 
