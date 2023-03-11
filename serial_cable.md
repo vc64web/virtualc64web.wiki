@@ -1,4 +1,4 @@
-vc64web features a virtual serial RS232 cabel which is connected with the user port of the emulated c64 ... on the host sidethis cable is connected to javascript
+vc64web features a virtual serial RS232 cabel which is connected with the user port of the emulated c64 ... on the host side this cable is connected to javascript
 
 to configure the speed use
 ```javascript
