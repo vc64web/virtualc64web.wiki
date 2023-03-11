@@ -21,6 +21,15 @@ _create a standalone package which contain all files to run your C64 program_
 - [[how to build a standalone version of your c64 prg and run it in the browser using the player|build_player_and_run]]
 
 
+### communicating with the C64 serial interface
+[[using the user port as a serial interface|serial_cable]]
+
+
+
 ### the technical stack on which vc64web is built on 
 - [[APIs used and consumed by vc64web|technical_stack]]
 - [the source code of vc64web](https://github.com/vc64web/virtualc64web)
+
+
+
+
