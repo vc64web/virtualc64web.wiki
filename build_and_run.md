@@ -1,14 +1,16 @@
 ## how to build and run it in a web browser 
 * install [emsdk](https://emscripten.org/docs/getting_started/downloads.html) 
+* make sure emsdk is in PATH (e.g. on unix with `source emsdk_env.sh`)
 * clone this repository into a folder 
 * cd into that folder
 * optional: copy c64-roms (four .bin files) into subfolder roms (this is optional ... missing roms can be loaded into emulator while running it)
-* `make` 
-* `make bin`
-* `./start.sh`
+* `mkdir b`
+* `emcmake cmake -S . -B b`
+* `cd b`
+* `make run`
 * open your browser and head to http://localhost:8080/
 
-_note_: start.sh starts an webserver with URL base path pointing to the folder where the build resides.
+_note_: `make run` starts an webserver with URL base path pointing to the folder where the build resides.
 
 
 * `make clean`    cleans the build
