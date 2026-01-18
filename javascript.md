@@ -21,6 +21,25 @@ function not_stopped(this_id) //returns whether a the user asked the script to s
 function set_port_owner(1..2,PORT_ACCESSOR.MANUAL or PORT_ACCESSOR.BOT); returns previous port owner
 ```
 
+```javascript
+//wait until the c64 shows its ready cursor after reset
+await wasm_ready_after_reset();
+```
+
+
+```javascript
+//waits after a load"*",8,1 until the IEC bus is free and the c64 is ready to accept typing again
+await disk_loading_finished();
+//so that one can type run
+await action("'run'=>Enter");
+```
+
+
+```javascript
+//simulates in the correct order a runstop restore key press
+wasm_runstop_restore();
+```
+
 
 # template for a game loop
 ```javascript
@@ -45,7 +64,7 @@ while(still_active())
 }
 ```
 
-instead of writing the A letter on the Amigas screen it will output the id of the button. Of course you can place any actions in the loop you like to.
+instead of writing the A letter on the C64-screen it will output the id of the button
 
 The script is still_active as long as the action button is visibily red. 
 
