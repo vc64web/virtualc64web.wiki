@@ -105,6 +105,23 @@ vc64web_player.samesite_file={
 };
 ```
 
+### If you like to to load all roms from a zip file this is the way to go
+
+```javascript
+vc64web_player.samesite_file={
+  roms_zip_url: 'http://my-site.de/roms.zip',
+  url: file_url, name: 'my_demo.d64'
+};
+```
+
+or
+
+```javascript
+vc64web_player.samesite_file={
+  roms_zip_base64: zip_with_roms_base64_encoded, 
+  url: file_url, name: 'my_demo.d64'
+};
+```
 
 maybe you like to see the next chapter ? We like to talk with the emulator ....
 
