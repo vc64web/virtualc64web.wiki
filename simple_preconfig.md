@@ -38,6 +38,8 @@ to supress the rom dialog when floppy rom is missing
 `dialog_on_disk=false`
 to surpess the disk dialog when an d64 or g64 will be inserted
 
+`roms_zip_url=https://my-site.de/roms.zip`
+to surpess the disk dialog when an d64 or g64 will be inserted
 
 see here how it looks like:
 
@@ -48,3 +50,7 @@ joystick port preconfig
 https://vc64web.github.io/#openROMS=true#port1=true#http://csdb.dk/getinternalfile.php/207233/joytester.prg
 
 https://vc64web.github.io/#openROMS=true#port2=true#http://csdb.dk/getinternalfile.php/207233/joytester.prg
+
+
+
+https://vc64web.github.io/#roms_zip_url=https://my-site.de/roms.zip#https://my-site.de/my_demo.d64
