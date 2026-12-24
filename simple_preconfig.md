@@ -53,4 +53,4 @@ https://vc64web.github.io/#openROMS=true#port2=true#http://csdb.dk/getinternalfi
 
 
 
-https://vc64web.github.io/#roms_zip_url=https://my-site.de/roms.zip#https://my-site.de/my_demo.d64
+https://vc64web.github.io/#roms_zip_url=https://vc64web.github.io/roms/pascual_roms.zip#https://vc64web.github.io/doc/media/my_demo.d64
